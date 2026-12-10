@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "stars": {
   "JonathanLemes": 1,
   "Teste-Tecnico-Watson": 0,
@@ -10,23 +10,23 @@
   "portfolio-caique-correa": 0,
   "palavraa": 0,
   "Moonlight-Vega-OS": 1,
-  "Jellyfin-Vega-OS": 3,
+  "Jellyfin-Vega-OS": 4,
   "NodeDesk": 7,
   "reilai": 0,
   "nodedesk-eink": 1,
   "dayfold": 11,
   "satops": 3
  },
- "totalStars": 33,
+ "totalStars": 34,
  "publicRepos": 15,
  "reposTouched": 41,
  "privateReposTouched": 33,
  "languages": {
-  "TypeScript": 513.9565027746089,
+  "TypeScript": 514.4251725951063,
   "MDX": 3.031807052243763,
   "Swift": 2.1337560461416802,
   "Java": 1.1399144102116872,
-  "JavaScript": 99.58765929312088,
+  "JavaScript": 100.1036918704733,
   "HCL": 0.6863210500254979,
   "D2": 0.03947903887651542,
   "Go": 15.36476341977926,
@@ -35,10 +35,10 @@
   "GDShader": 0.44126922529654494,
   "Lua": 3.0491168873606855,
   "Jinja": 0.9798171908187862,
-  "Objective-C": 0.24910335451795185,
-  "Groovy": 0.1434119276664034,
-  "Less": 0.040935943072258604,
-  "Gherkin": 0.017119961238782875,
+  "Objective-C": 0.2575608061391656,
+  "Groovy": 0.14828098871333603,
+  "Less": 0.042325782879002107,
+  "Gherkin": 0.01770121091410038,
   "C++": 13.275560778360408,
   "PLpgSQL": 1.4302359203232284,
   "TSQL": 0.030784737570738106,
@@ -50,7 +50,7 @@
   "Bru": 0.3884488468754336,
   "C#": 0.06400462282815224
  },
- "total": 1588,
+ "total": 1595,
  "weeks": [
   [
    [
@@ -1627,7 +1627,11 @@
    ],
    [
     "2026-12-09",
-    12
+    14
+   ],
+   [
+    "2026-12-10",
+    5
    ]
   ]
  ]
